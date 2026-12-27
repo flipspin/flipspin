@@ -7,6 +7,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.2]
+
+Security updates for the packages Flipspin is built with. Upgrade in place;
+your library and accounts stay as they are.
+
+### Downloads
+
+| Platform | File |
+|---|---|
+| macOS (Apple Silicon) | `Flipspin_0.1.2_aarch64.dmg` |
+| Windows (x64, preview) | `Flipspin_0.1.2_x64-setup.exe` |
+| Linux (x64, preview) | `Flipspin_0.1.2_amd64.AppImage` or `.deb` |
+| Server (Docker, amd64 and arm64) | `ghcr.io/flipspin/flipspin-server:0.1.2` |
+
+The desktop builds are still unsigned; [INSTALL.md](https://github.com/flipspin/flipspin/blob/main/docs/INSTALL.md) shows how to
+open them.
+
+### Security
+
+- Updated requests, idna and opentelemetry-api in the server.
+- Updated rustls and cookie in the desktop app.
+- Updated the build and test tools, including Vite and Vitest.
+
 ## [0.1.1]
 
 Fixes and polish from testing 0.1.0 on Windows, plus dependency security
@@ -97,6 +120,7 @@ open them on macOS and Windows. The one-line server install is in the
 - Native iPhone and Android apps (use an OpenSubsonic client).
 - Lyrics transcription; lyrics are synced only.
 
-[Unreleased]: https://github.com/flipspin/flipspin/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/flipspin/flipspin/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/flipspin/flipspin/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/flipspin/flipspin/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/flipspin/flipspin/releases/tag/v0.1.0

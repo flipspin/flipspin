@@ -6,7 +6,7 @@ set -eu
 resolve_release() {
     release_response=$(curl -fsSL --connect-timeout 3 --max-time 8 \
             -H 'Accept: application/vnd.github+json' \
-            -A 'Flipspin/0.1.1 ( https://github.com/flipspin/flipspin )' \
+            -A 'Flipspin/0.1.2 ( https://github.com/flipspin/flipspin )' \
             https://api.github.com/repos/flipspin/flipspin/releases/latest 2>/dev/null) || release_response=''
     release_tag=$(printf '%s\n' "$release_response" | sed -n 's/.*"tag_name"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p'
     ) || release_tag=''

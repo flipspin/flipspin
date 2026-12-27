@@ -14,7 +14,7 @@ from app.infra.paths import data_root as resolve_root, default_music_dir, REQUIR
 
 # Single source of truth for the API version reported by ``/`` and ``/api/health``
 # (and used as the FastAPI app version).
-APP_VERSION = "0.1.1"  # keep in sync with package.json; GET /api/health reports it
+APP_VERSION = "0.1.2"  # keep in sync with package.json; GET /api/health reports it
 
 # The one data directory every default hangs off: music, playlists, logs, the
 # persisted .env, caches, tools and models. Nothing else spells this path out.
