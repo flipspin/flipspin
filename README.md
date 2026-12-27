@@ -98,7 +98,7 @@ Unraid: the template in [deploy/unraid](deploy/unraid). Flags, reverse proxies, 
 |---|---|---|
 | [.dmg](https://github.com/flipspin/flipspin/releases/latest) · Apple Silicon | [.exe](https://github.com/flipspin/flipspin/releases/latest) · x64 | [.AppImage · .deb](https://github.com/flipspin/flipspin/releases/latest) · x64 |
 
-Windows and Linux builds pass automated checks but have not been tested hands-on yet. The builds are unsigned; see [installation steps](docs/INSTALL.md) for the macOS and Windows prompts. Before updating, read [Upgrading and backups](docs/upgrading.md).
+The macOS and Windows builds have been tested hands-on; the Linux build has only passed automated checks. The builds are unsigned; see [installation steps](docs/INSTALL.md) for the macOS and Windows prompts. Before updating, read [Upgrading and backups](docs/upgrading.md).
 
 **Clients**: the Flipspin desktop app, or any OpenSubsonic app. Native Android and iPhone apps are in development.
 
